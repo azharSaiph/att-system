@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eagle head E logo">
+  <title>Eagle Head E Logo</title>
+  <rect width="100%" height="100%" fill="none"/>
+  <!-- circle background subtle -->
+  <circle cx="100" cy="100" r="92" fill="#fff" stroke="#EDEDED"/>
+  <!-- stylized eagle head forming the inner curve of e -->
+  <g transform="translate(28,28)">
+    <path d="M40 120c30-4 54-30 54-62 0-14-4-28-12-34-6 4-20 18-22 26-2 10 6 18 10 20 0 0-24 6-30 8-6 2-10 12-2 20 8 8 20 18 40 12z" fill="#5D0013"/>
+    <path d="M96 44c0 0 24-2 38 12 10 10 8 28 2 36-10 10-24 14-34 16-10 2-36 4-36 4s8-20 8-36c0-22 22-32 22-32z" fill="#F6494B" opacity="0.95"/>
+    <!-- big E letter, integrated and subtle -->
+    <text x="6" y="110" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#fff" opacity="0.95">e</text>
+  </g>
+</svg>

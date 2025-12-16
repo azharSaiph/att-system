@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eagle emblem E logo">
+  <title>Eagle Emblem E Logo</title>
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#5D0013"/>
+      <stop offset="100%" stop-color="#4b0020"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="none"/>
+  <circle cx="100" cy="100" r="80" fill="url(#g1)"/>
+  <!-- emblem eagle wing & e -->
+  <g transform="translate(40,44)">
+    <path d="M8 56c14-14 32-22 56-22 6 0 18 2 24 6 6 4 14 12 18 16 0 0-14 36-44 36-34 0-54-24-54-36 0-6 0-12 0-16z" fill="#fff" opacity="0.12"/>
+    <text x="10" y="88" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#F6494B">e</text>
+    <path d="M120 12c-6 0-20 14-26 22-2 4 18-2 26 4 8 6 10 16 10 16s12-22 8-38c-4-16-18-4-18-4z" fill="#fff" opacity="0.18"/>
+  </g>
+</svg>

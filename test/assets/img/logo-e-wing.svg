@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eagle wing E logo">
+  <title>Eagle Wing E Logo</title>
+  <rect width="100%" height="100%" fill="none"/>
+  <!-- letter e -->
+  <g transform="translate(40,40)">
+    <text x="0" y="70" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#5D0013">e</text>
+    <!-- stylized wing attached to the e -->
+    <path d="M110 20c-6 10-18 24-18 24s22-2 38 10c12 9 18 18 18 18s18-34 18-48c0-20-30-12-56-4z" fill="#F6494B" opacity="0.95" transform="translate(0,6)"/>
+    <path d="M110 44c-10 12-28 14-28 14s28 2 44 18c12 12 20 22 20 22s14-36 6-50c-8-14-36-4-42-4z" fill="#FF8A88" opacity="0.18" transform="translate(0,6)"/>
+  </g>
+</svg>

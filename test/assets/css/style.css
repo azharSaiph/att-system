@@ -1,0 +1,37 @@
+/* Theme colors */
+:root{
+  --primary: #5D0013;
+  --secondary: #F6494B;
+  --muted: #6c757d;
+  --card-bg: #ffffff;
+}
+body{background:#f5f7fb}
+/* Sidebar */
+#sidebar{width:220px;min-height:100vh}
+.sidebar .sidebar-header{background:linear-gradient(180deg, var(--primary), #4b0010);color:#fff}
+.sidebar ul.components li a{color:#333}
+#page-content{padding:20px}
+/* Navbar overrides */
+.navbar{background:#fff}
+.navbar .navbar-brand{color:var(--primary);font-weight:600}
+.btn-primary{background:var(--primary);border-color:var(--primary)}
+.btn-secondary{background:var(--secondary);border-color:var(--secondary)}
+.card .card-header{background:transparent;border-bottom:0;color:#222;font-weight:600}
+.metric-card{border-left:6px solid var(--primary)}
+.metric-card .value{font-size:1.6rem;font-weight:700}
+.table thead th{background:#fff;border-bottom:2px solid #eee}
+/* Responsive adjustments */
+@media (max-width: 767px){
+  #sidebar{position:fixed;left:-260px;top:0;z-index:1049;transition:left .25s}
+  #sidebar.show{left:0}
+  #page-wrapper #page-content{padding:10px}
+}
+
+/* Login / auth visuals */
+.auth-card{border-radius:12px;border:0;overflow:hidden}
+.auth-card .col-md-6{min-height:320px}
+.logo-thumb{opacity:0.9;border:2px solid transparent}
+.logo-thumb.border-primary{border-color:var(--primary);opacity:1}
+.auth-card .bg-light{background:linear-gradient(180deg,#fbfdff,#f3f6fb)}
+
+footer{padding:10px;text-align:center;color:#666}
